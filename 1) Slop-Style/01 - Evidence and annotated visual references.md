@@ -18,15 +18,15 @@ Research snapshot: 2026-11-30. A link to a reference image is an **inspection ta
 
 **Production inference:** wide composition gives the tool and eggs room to breathe; the larger guardian hints at risk without crowding the action. Build an original thumbnail with one action, one reward cluster and one guardian silhouette. Render character, tool and eggs as separate readable planes. Inspect crops at 16:9, square and phone feed width.
 
-### A3. Steal An Egg — Roblox experience media
-[Open official game page](https://www.roblox.com/games/140065639004110/Steal-An-Egg) · [Open image attached to the official page](https://tr.rbxcdn.com/180DAY-48542be21658fca378f9d7b759202d67/500/280/Image/Jpeg/noFilter).
+### A3. Steal An Egg — primary experience media and dated icon history
+[Open official game page](https://www.roblox.com/games/107778070777162/Steal-An-Egg) · [Open image attached to the official page](https://tr.rbxcdn.com/180DAY-1e742eea0123525631cc6b21b4f77efc/500/280/Image/Jpeg/noFilter) · [Open a tracked 2026-11-28 icon variant](https://tr.rbxcdn.com/180DAY-de1fa1528e87871c3acb258c9e70ef2f/512/512/Image/Webp/noFilter) · [Open a historical thumbnail](https://tr.rbxcdn.com/180DAY-8afa0f347593eaa84420d87f543337bf/768/432/Image/Webp/noFilter) · [dated media history](https://rivalducks.com/apps/radar/games/10563114921-steal-an-egg).
 
-**Observed evidence:** official listing confirms Arctic Byte Studios and the take–hatch–earn–upgrade loop. The linked listing image is a small format capture. Inspect at source size for composition before making detailed colour or typography claims; do not confuse it with third-party games sharing the name.
+**Identity:** the original game studied here is by **and Collect Rare Pets**, root place 107778070777162, universe 10563114921. Other experiences share its title and description. The icon changed many times in 2026, while a tracked thumbnail was removed in August. Record the image date before treating any media as the current campaign.
 
-**Production inference:** a promotional asset should show the player, a legible stolen egg and pursuit in one glance. The game's own selling point is a valuable object taken under pressure, followed by a collectible reveal.
+**Evidence boundary:** the linked image assets are the actual experience listing/media records. Their detailed composition has not been independently annotated at full resolution. A later visual review should make a frame-by-frame composition sheet; do not infer the current icon from the genre comparison below. The official description confirms guarded-egg theft, hatching, income and Speed progression.
 
-### A4. Similar-title thumbnail, **identity unverified**
-[Open icy Yeti example](https://tr.rbxcdn.com/180DAY-3a7682bf777c8b5a9ee044f2ff932ae6/768/432/Image/Webp/noFilter). Search indexed this image under place 107778070777162, a different Roblox place from Arctic Byte Studios' 140065639004110. **Do not attribute this image to the studied original.** It illustrates an applicable high-contrast formula: foreground sprinting player holding a rainbow egg, gigantic pursuer, environment-specific ice, directional arrow and reward annotation. Use as a genre comparison only.
+### A4. Similar-title thumbnail, **different experience**
+[Open icy Yeti example](https://tr.rbxcdn.com/180DAY-3a7682bf777c8b5a9ee044f2ff932ae6/768/432/Image/Webp/noFilter). Search indexed this image under the **primary experience place 107778070777162**, matching the original. It is a *historical or alternate media capture*, with exact date uncertain. Foreground runner carries a rainbow egg, huge ice guardian chases behind, egg nest and icy crystals establish biome, bold arrow/value annotation foregrounds reward. Verify media date before calling it the current thumbnail. Study its readable player–reward–threat triangle and produce original art with distinct character, guardian, egg and composition.
 
 ## B. Steal An Egg — visible in-game frames
 
