@@ -1,0 +1,9 @@
+# Machine blockouts and upgrade ladder
+
+Build the ordinary machine from its physical interaction. For a treadmill, define belt deck, stand root, stride line, motor housing, control face and walk-on approach. Start with a 1.4-avatar-width belt and about 2.6 avatar heights of deck length, then tune to the existing gameplay animations. Keep belt and housing distinct and show movement with material scrolling. Record gain units beside the action and show an upgrade delta with the same units.
+
+For Steal a Character's Overdrive treadmill, design a separate crimson tier using a dark chassis, crimson rails and a restrained red progress light. The dark and red transition should read at actual camera distance. Align speed gain ticks to the established training state. Use a standard treadmill instance for visual comparison. Add one silhouette change such as a larger rear motor or paired side braces so the upgrade remains identifiable with event lighting off. [Treadmill form and gain reference](https://eggipedia.com/)
+
+A pickaxe prototype needs a usable grip, a head with plausible weight, a strike animation marker and a target collision check at the impact beat. Make the first tool readable in hand at side view. At Power tier changes, swap the head profile and impact texture together, and verify that the shop and equipped tool agree. [Reference shop and breaking sequence](https://playsurge.gg/breakdowns/break-and-steal-an-egg)
+
+An incubator or fuse machine needs idle, active, ready and unavailable states. Use a physical input/output location and a compatible UI view. The fuse card should show the exact consumed items, output preview and capacity early. Record placement sockets, activation radius, source asset names and all progress feedback on delivery. Compare [[Treadmill, pickaxe and incubator references]].
