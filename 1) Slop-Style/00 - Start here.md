@@ -1,12 +1,12 @@
 # Slop-style game production — research index
 
-> Scope: visual and system analysis of **Steal An Egg** (Arctic Byte Studios, Roblox place 140065639004110) and **Break and Steal an Egg** (ILGames x Eggs, place 114326934417838). Research checked 2026-11-30. This is a production reference for original Plunium games. Reproduce the level of craft and the broad design vocabulary while designing distinct characters, icons, eggs, maps, names and artwork.
+> Scope: visual and system analysis of **Steal An Egg** (and Collect Rare Pets, Roblox place 107778070777162) and **Break and Steal an Egg** (ILGames x Eggs, place 114326934417838). Research checked 2026-11-30. This is a production reference for original Plunium games. Reproduce the level of craft and the broad design vocabulary while designing distinct characters, icons, eggs, maps, names and artwork.
 
 ## Start here
 
 1. [[01 - Evidence and annotated visual references]] provides direct links to source screenshots, what is visible, and the design decisions that can be inferred.
 2. [[02 - Comparative reverse engineering]] explains each game's observable loop, progression and quality mechanisms. Treat dated game details as snapshots.
-3. [[03 - Production specification for Claude]] converts those observations into instructions, workflows, acceptance criteria and a ready-to-use task brief.
+3. [[03 - Production specification for Claude]] converts those observations into instructions, workflows, acceptance criteria and a ready-to-use task brief.\n4. [[04 - Footage audit and screen inventory]] adds timed gameplay observations for both games and a screen-by-screen reconstruction checklist.
 
 ## Source confidence and limitations
 
@@ -38,7 +38,7 @@ The two official descriptions support these broad mechanics. Interface details a
 
 ## Sources
 
-- [Steal An Egg official Roblox page](https://www.roblox.com/games/140065639004110/Steal-An-Egg)
+- [Steal An Egg official Roblox page](https://www.roblox.com/games/107778070777162/Steal-An-Egg)\n- [Dated gameplay footage breakdown of Steal An Egg](https://playsurge.gg/breakdowns/steal-an-egg)
 - [Break and Steal an Egg official Roblox page](https://www.roblox.com/games/114326934417838/Break-and-Steal-an-Egg)
 - [Steal an Egg pets and income guide, September 2026](https://bo3.gg/games/articles/steal-an-egg-pets-guide)
 - [Break and Steal an Egg beginner screenshot, October 2026](https://bloxron.com/break-and-steal-an-egg/beginner-guide)
