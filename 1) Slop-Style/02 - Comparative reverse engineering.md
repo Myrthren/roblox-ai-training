@@ -6,7 +6,7 @@ This document derives reproducible **design principles** from visible screens an
 
 ### Steal An Egg
 
-**Official description:** take eggs from pets, hatch rare pets, earn cash from pets, upgrade treadmill/base, train Speed, steal from other players, seek rare eggs, sizes and mutations. [Official page](https://www.roblox.com/games/140065639004110/Steal-An-Egg). A September guide describes steal → bring home → hatch → place in pen → earn → buy upgrades. [Dated guide](https://bo3.gg/games/articles/steal-an-egg-pets-guide).
+**Official description:** take eggs from pets, hatch rare pets, earn cash from pets, upgrade treadmill/base, train Speed, steal from other players, seek rare eggs, sizes and mutations. [Official page](https://www.roblox.com/games/107778070777162/Steal-An-Egg). A September guide describes steal → bring home → hatch → place in pen → earn → buy upgrades. [Dated guide](https://bo3.gg/games/articles/steal-an-egg-pets-guide).
 
 | Player phase | Visible promise | Necessary visual content | Original implementation requirement |
 | --- | --- | --- | --- |
