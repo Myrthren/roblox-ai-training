@@ -7,6 +7,9 @@
 1. [[01 - Evidence and annotated visual references]] provides direct links to source screenshots, what is visible, and the design decisions that can be inferred.
 2. [[02 - Comparative reverse engineering]] explains each game's observable loop, progression and quality mechanisms. Treat dated game details as snapshots.
 3. [[03 - Production specification for Claude]] converts those observations into instructions, workflows, acceptance criteria and a ready-to-use task brief.\n4. [[04 - Footage audit and screen inventory]] adds timed gameplay observations for both games and a screen-by-screen reconstruction checklist.
+5. [[05 - Visual benchmark and asset recipes]] embeds selected reference images and specifies how to build original icons, thumbnails, eggs and creatures.
+6. [[06 - World and interface construction]] turns the observed hubs, corridors, zones and HUD into a build sequence and screen states.
+7. [[07 - Claude production tasks and correction loops]] contains ready-to-assign briefs with deliverables, rejection criteria and repair steps.
 
 ## Source confidence and limitations
 
@@ -27,6 +30,13 @@
 | Extra choice | Rarity, size and mutation compound a hatch's value | Pickaxe strength, break time, hatch quality and safe return determine a run |
 
 The two official descriptions support these broad mechanics. Interface details and later additions come from the dated third-party captures in the companion notes.
+
+## Assign a task
+
+- **Create an egg or pet:** read 01 → 05 → 07 task A or B; use 03 for quality checks.
+- **Create a zone or hub:** read 01 → 02 → 06 → 07 task C.
+- **Create an icon or thumbnail:** read 01 → 05 → 07 task D.
+- **Implement gameplay or UI:** read 02 → 03 → 04 → 06. Verify through Studio's normal game entry point.
 
 ## How Claude should use this section
 
