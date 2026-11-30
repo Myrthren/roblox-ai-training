@@ -25,8 +25,8 @@ Research snapshot: 2026-11-30. A link to a reference image is an **inspection ta
 
 **Evidence boundary:** the linked image assets are the actual experience listing/media records. Their detailed composition has not been independently annotated at full resolution. A later visual review should make a frame-by-frame composition sheet; do not infer the current icon from the genre comparison below. The official description confirms guarded-egg theft, hatching, income and Speed progression.
 
-### A4. Similar-title thumbnail, **different experience**
-[Open icy Yeti example](https://tr.rbxcdn.com/180DAY-3a7682bf777c8b5a9ee044f2ff932ae6/768/432/Image/Webp/noFilter). Search indexed this image under the **primary experience place 107778070777162**, matching the original. It is a *historical or alternate media capture*, with exact date uncertain. Foreground runner carries a rainbow egg, huge ice guardian chases behind, egg nest and icy crystals establish biome, bold arrow/value annotation foregrounds reward. Verify media date before calling it the current thumbnail. Study its readable player–reward–threat triangle and produce original art with distinct character, guardian, egg and composition.
+### A4. Steal An Egg — historical icy Yeti thumbnail
+[Open icy Yeti example](https://tr.rbxcdn.com/180DAY-3a7682bf777c8b5a9ee044f2ff932ae6/768/432/Image/Webp/noFilter). This image was indexed under the primary experience place 107778070777162. It is a *historical or alternate media capture*, with exact date uncertain. Foreground runner carries a rainbow egg, huge ice guardian chases behind, egg nest and icy crystals establish biome, bold arrow/value annotation foregrounds reward. Verify media date before calling it the current thumbnail. Study its readable player–reward–threat triangle and produce original art with distinct character, guardian, egg and composition.
 
 ## B. Steal An Egg — visible in-game frames
 
