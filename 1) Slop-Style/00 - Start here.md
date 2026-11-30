@@ -10,6 +10,7 @@
 5. [[05 - Visual benchmark and asset recipes]] embeds selected reference images and specifies how to build original icons, thumbnails, eggs and creatures.
 6. [[06 - World and interface construction]] turns the observed hubs, corridors, zones and HUD into a build sequence and screen states.
 7. [[07 - Claude production tasks and correction loops]] contains ready-to-assign briefs with deliverables, rejection criteria and repair steps.
+8. [[08 - Nine-zone visual atlas]] embeds dated Break and Steal an Egg zone frames with source-grounded labels and Plunium design translations.
 
 ## Source confidence and limitations
 
