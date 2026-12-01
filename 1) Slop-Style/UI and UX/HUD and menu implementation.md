@@ -1,5 +1,7 @@
 # HUD and menu implementation
 
+For annotated panel bounds, Roblox component details and server-confirmed transitions, see [[Measured HUD and menu anatomy]], [[Roblox UI components and responsive layout]] and [[UI transitions and interaction specifications]].
+
 ## Screen state contract
 
 | Game state | Reserve screen space for | Clear or condense |

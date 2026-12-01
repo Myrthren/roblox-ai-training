@@ -1,5 +1,7 @@
 # Model sheets, 3D clothing and rig checks
 
+For mesh decomposition, bevels, UVs, rig pivots and asset transfer, see [[Model decomposition from gameplay frames]] and [[Blender to Studio asset pipeline]].
+
 Build from the comparisons in [[Creature and character reference studies]]. On a six-panel sheet include front, side, rear, three-quarter, face close-up and carried pose with the game's actual avatar. Align ankles, knees, hips, shoulders and eyes across views. Draw positive volume in armour, sleeves and coat folds. For a flat catalog outfit, document that treatment in the brief so the final review uses the right standard.
 
 **Worked brief:** For an original Observatory Keeper, define a helmet with a tall crescent viewing window, one off-centre telescope shoulder, heavy rectangular gloves and a split amber expedition coat. Test a dark blue underlayer and three amber cloth blocks, then use translucent material only inside the window. Align each separately modelled plate to a moving body segment. The outline should read in grayscale at plot distance even with the window emission off.

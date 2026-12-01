@@ -2,6 +2,17 @@
 
 Production playbook for original Plunium games in the style of Roblox's viral collect-and-steal simulators. The case studies use **Steal An Egg** by and Collect Rare Pets (place 107778070777162) and **Break and Steal an Egg** by ILGames x Eggs (place 114326934417838). Historical footage and screenshots describe specific builds. Original Plunium recipes and prototype numbers are marked as design proposals. [Steal An Egg on Roblox](https://www.roblox.com/games/107778070777162/Steal-An-Egg) · [Break and Steal an Egg on Roblox](https://www.roblox.com/games/114326934417838/Break-and-Steal-an-Egg)
 
+## Deep production breakdowns
+
+| Task | Reference analysis | Build and verify |
+| --- | --- | --- |
+| Zone blockout | [[Zone frame measurements and composition]] | [[Modular zone kit and Studio assembly]], [[Lighting, materials and zone diagnosis]], [[Original Nuclear kit prototype]] |
+| HUD and menus | [[Measured HUD and menu anatomy]] | [[Roblox UI components and responsive layout]], [[UI transitions and interaction specifications]] |
+| Character or pet | [[Model decomposition from gameplay frames]] | [[Blender to Studio asset pipeline]] |
+| Eggs and guards | [[Egg geometry, readable tiers and break parts]] | [[Guardian modelling and telegraph tests]] |
+| Pens and machines | [[Plot construction, walking rigs and label density]] | [[Machine and tool construction from references]] |
+| Playable quality pass | [[Original Nuclear kit prototype]] | [[Studio quality review for the vertical slice]] |
+
 ## Choose the folder for your task
 
 | Folder | Inspect the reference | Build | Continue with |

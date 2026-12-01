@@ -1,5 +1,7 @@
 # Zone kit and Nuclear worked brief
 
+For measured source frames and building from the module grid, see [[Zone frame measurements and composition]], [[Modular zone kit and Studio assembly]] and [[Original Nuclear kit prototype]].
+
 Use [[Zone composition comparison]] to review foreground saturation and distant silhouettes. Begin the Roblox graybox at the connection to the previous zone. Preserve the current map's walkable footprint and spawn locations when redesigning an existing zone until you have a tested replacement.
 
 ## Nuclear zone design for Steal a Character
