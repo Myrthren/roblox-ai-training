@@ -1,5 +1,8 @@
 # Thumbnail storyboard and render workflow
 
+For measured reference compositions and true-size asset checks, see [[Measured wide thumbnail composition and hierarchy]], [[Render game assets for discovery art]] and [[Thumbnail proof sheet and release review]].
+
+
 Create a separate storyboard for **the pursuit**, **the collectible reveal**, and **the biome fantasy**. See [[Thumbnail reference studies]] for the difference between an imminent strike and a pose that already shows possession. Render only a premise the game can demonstrate in play.
 
 | Panel | Original Steal a Character composition | What to test |

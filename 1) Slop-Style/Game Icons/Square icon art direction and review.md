@@ -1,5 +1,8 @@
 # Square icon art direction and review
 
+For a source-asset workflow and concrete framing, see [[Measured icon art direction from three games]], [[Square icon shot cards for Plunium]], [[Render game assets for discovery art]] and [[Discovery art defect checklist]].
+
+
 ## Build a square composition
 
 Use the poses in [[Icon reference studies]] to identify the action silhouette. For a first Plunium draft on a 512 × 512 canvas, use the following original layout: face around (150, 195), held character around (275, 245), guardian around (388, 145), and the grounded carrier's foot around (122, 434). Treat those as thumbnail sketch coordinates. Lift the guardian behind the carried character only if the heads stay distinct. Leave the outer 7% free of critical faces and hands. The published art should fit the experience's actual theme. [Roblox place icon guidance](https://create.roblox.com/docs/production/publishing/experience-icons)
