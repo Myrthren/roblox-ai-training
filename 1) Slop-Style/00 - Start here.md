@@ -8,7 +8,7 @@ Start with the [one-shot build brief](Gameplay%20Systems%20and%20Testing/10%20-%
 
 ## Promotional art
 
-For promotional art, start with [[Measured icon art direction from three games]] and [[Measured wide thumbnail composition and hierarchy]]. Follow [[Render game assets for discovery art]], [[Discovery art defect checklist]] and [[Thumbnail proof sheet and release review]] to produce and verify an original render.
+For promotional art, start with [[Measured icon art direction from three games]] and [[Measured wide thumbnail composition and hierarchy]]. Follow [[Render game assets for discovery art]], [[Discovery art defect checklist]] and [[Thumbnail proof sheet and release review]] to produce and verify an original render. For the current handmade look and next Studio shot, use the Plunium style gate in [[Thumbnail storyboard and render workflow]].
 
 ## Deep production breakdowns
 
