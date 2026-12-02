@@ -12,33 +12,33 @@ For promotional art, start with [[Measured icon art direction from three games]]
 
 ## Deep production breakdowns
 
-| Task | Reference analysis | Build and verify |
-| --- | --- | --- |
-| Zone blockout | [[Zone frame measurements and composition]] | [[Modular zone kit and Studio assembly]], [[Lighting, materials and zone diagnosis]], [[Original Nuclear kit prototype]] |
-| HUD and menus | [[Measured HUD and menu anatomy]] | [[Roblox UI components and responsive layout]], [[UI transitions and interaction specifications]] |
-| Character or pet | [[Model decomposition from gameplay frames]] | [[Blender to Studio asset pipeline]] |
-| Eggs and guards | [[Egg geometry, readable tiers and break parts]] | [[Guardian modelling and telegraph tests]] |
-| Pens and machines | [[Plot construction, walking rigs and label density]] | [[Machine and tool construction from references]] |
-| Playable quality pass | [[Original Nuclear kit prototype]] | [[Studio quality review for the vertical slice]] |
+| Task                  | Reference analysis                                    | Build and verify                                                                                                         |
+| --------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Zone blockout         | [[Zone frame measurements and composition]]           | [[Modular zone kit and Studio assembly]], [[Lighting, materials and zone diagnosis]], [[Original Nuclear kit prototype]] |
+| HUD and menus         | [[Measured HUD and menu anatomy]]                     | [[Roblox UI components and responsive layout]], [[UI transitions and interaction specifications]]                        |
+| Character or pet      | [[Model decomposition from gameplay frames]]          | [[Blender to Studio asset pipeline]]                                                                                     |
+| Eggs and guards       | [[Egg geometry, readable tiers and break parts]]      | [[Guardian modelling and telegraph tests]]                                                                               |
+| Pens and machines     | [[Plot construction, walking rigs and label density]] | [[Machine and tool construction from references]]                                                                        |
+| Playable quality pass | [[Original Nuclear kit prototype]]                    | [[Studio quality review for the vertical slice]]                                                                         |
 
 ## Choose the folder for your task
 
-| Folder | Inspect the reference | Build | Continue with |
-| --- | --- | --- | --- |
-| Game Icons | [[Icon reference studies]] | [[Square icon art direction and review]] | [[Icon briefs for Steal a Character]] |
-| Thumbnails | [[Thumbnail reference studies]] | [[Thumbnail storyboard and render workflow]] | [[Thumbnail comparison and iteration sheet]] |
-| UI and UX | [[UI reference studies and screen anatomy]] | [[HUD and menu implementation]] | [[HUD icons, labels and accessibility review]] |
-| Eggs and Hatching | [[Egg reference studies]] | [[Egg modelling, hatching and 2D exports]] | [[Hatch and reward effects]] |
-| Characters and Pets | [[Creature and character reference studies]] | [[Model sheets, 3D clothing and rig checks]] | [[Pen and base reference studies]] |
-| Zones and Maps | [[Zone composition comparison]] | [[Zone kit and Nuclear worked brief]] | [[Steal An Egg world and hub references]] |
-| Guards and Chases | [[Guardian reference studies]] | [[Guard pursuit tuning and playtest]] | [[Carry and banking state design]] |
-| Bases and Pens | [[Pen and base reference studies]] | [[Walking pens and upgrade tiers]] | [[Economy and pacing worksheet]] |
-| Tools and Machines | [[Treadmill, pickaxe and incubator references]] | [[Machine blockouts and upgrade ladder]] | [[Shop and event reference studies]] |
-| Effects Animation and Audio | [[Effects and feedback reference studies]] | [[Hatch and reward effects]] | [[Egg modelling, hatching and 2D exports]] |
-| Progression and Economy | [[Progression reference studies]] | [[Economy and pacing worksheet]] | [[HUD and menu implementation]] |
-| Monetisation and Live Ops | [[Shop and event reference studies]] | [[Designing shops and update events]] | [[Progression reference studies]] |
-| Gameplay Systems and Testing | [[Gameplay reference studies]] | [[Carry and banking state design]] | [[Claude build handoff and review]] |
-| Reference Library | [[01 - Evidence and annotated visual references]] | [[04 - Footage audit and screen inventory]] | [[05 - Visual benchmark and asset recipes]] |
+| Folder                       | Inspect the reference                             | Build                                        | Continue with                                  |
+| ---------------------------- | ------------------------------------------------- | -------------------------------------------- | ---------------------------------------------- |
+| Game Icons                   | [[Icon reference studies]]                        | [[Square icon art direction and review]]     | [[Icon briefs for Steal a Character]]          |
+| Thumbnails                   | [[Thumbnail reference studies]]                   | [[Thumbnail storyboard and render workflow]] | [[Thumbnail comparison and iteration sheet]]   |
+| UI and UX                    | [[UI reference studies and screen anatomy]]       | [[HUD and menu implementation]]              | [[HUD icons, labels and accessibility review]] |
+| Eggs and Hatching            | [[Egg reference studies]]                         | [[Egg modelling, hatching and 2D exports]]   | [[Hatch and reward effects]]                   |
+| Characters and Pets          | [[Creature and character reference studies]]      | [[Model sheets, 3D clothing and rig checks]] | [[Pen and base reference studies]]             |
+| Zones and Maps               | [[Zone composition comparison]]                   | [[Zone kit and Nuclear worked brief]]        | [[Steal An Egg world and hub references]]      |
+| Guards and Chases            | [[Guardian reference studies]]                    | [[Guard pursuit tuning and playtest]]        | [[Carry and banking state design]]             |
+| Bases and Pens               | [[Pen and base reference studies]]                | [[Walking pens and upgrade tiers]]           | [[Economy and pacing worksheet]]               |
+| Tools and Machines           | [[Treadmill, pickaxe and incubator references]]   | [[Machine blockouts and upgrade ladder]]     | [[Shop and event reference studies]]           |
+| Effects Animation and Audio  | [[Effects and feedback reference studies]]        | [[Hatch and reward effects]]                 | [[Egg modelling, hatching and 2D exports]]     |
+| Progression and Economy      | [[Progression reference studies]]                 | [[Economy and pacing worksheet]]             | [[HUD and menu implementation]]                |
+| Monetisation and Live Ops    | [[Shop and event reference studies]]              | [[Designing shops and update events]]        | [[Progression reference studies]]              |
+| Gameplay Systems and Testing | [[Gameplay reference studies]]                    | [[Carry and banking state design]]           | [[Claude build handoff and review]]            |
+| Reference Library            | [[01 - Evidence and annotated visual references]] | [[04 - Footage audit and screen inventory]]  | [[05 - Visual benchmark and asset recipes]]    |
 
 ## Use the notes during production
 
