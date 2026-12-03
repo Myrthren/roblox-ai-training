@@ -30,7 +30,7 @@ For promotional art, start with [[Measured icon art direction from three games]]
 | UI and UX                    | [[UI reference studies and screen anatomy]]       | [[HUD and menu implementation]]              | [[HUD icons, labels and accessibility review]] |
 | Eggs and Hatching            | [[Egg reference studies]]                         | [[Egg modelling, hatching and 2D exports]]   | [[Hatch and reward effects]]                   |
 | Characters and Pets          | [[Creature and character reference studies]]      | [[Model sheets, 3D clothing and rig checks]] | [[Pen and base reference studies]]             |
-| Zones and Maps               | [[Zone composition comparison]]                   | [[Zone kit and Nuclear worked brief]]        | [[Steal An Egg world and hub references]]      |
+| Zones and Maps               | [[Zone composition comparison]], [[Player-view zone evidence and SAC quality brief]] | [[Zone kit and Nuclear worked brief]]        | [[Steal An Egg world and hub references]]      |
 | Guards and Chases            | [[Guardian reference studies]]                    | [[Guard pursuit tuning and playtest]]        | [[Carry and banking state design]]             |
 | Bases and Pens               | [[Pen and base reference studies]]                | [[Walking pens and upgrade tiers]]           | [[Economy and pacing worksheet]]               |
 | Tools and Machines           | [[Treadmill, pickaxe and incubator references]]   | [[Machine blockouts and upgrade ladder]]     | [[Shop and event reference studies]]           |
