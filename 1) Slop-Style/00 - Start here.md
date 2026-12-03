@@ -40,6 +40,10 @@ For promotional art, start with [[Measured icon art direction from three games]]
 | Gameplay Systems and Testing | [[Gameplay reference studies]]                    | [[Carry and banking state design]]           | [[Claude build handoff and review]]            |
 | Reference Library            | [[01 - Evidence and annotated visual references]] | [[04 - Footage audit and screen inventory]]  | [[05 - Visual benchmark and asset recipes]]    |
 
+## Steal a Character zone redesigns
+
+Open the individual visual briefs before reworking the existing corridor: [[Volcano — zone redesign brief]], [[Candy — zone redesign brief]], [[Jungle — zone redesign brief]], [[Cyber — zone redesign brief]] and [[Heaven — zone redesign brief]]. Each has three image references, a one-line feeling, the current-version failure to check in Studio, and specific landmark, path and prop requirements. The notes do not claim a live Studio inspection; capture the existing zone before making a final removal list.
+
 ## Use the notes during production
 
 1. Open the reference study for your task. Use the embedded frame or source link to compare visible shape, scale, placement and lighting. Check the title and place ID before using a similar-title image.
