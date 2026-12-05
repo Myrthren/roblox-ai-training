@@ -55,6 +55,16 @@ Do not paste the entire vault into the builder's context. Link the task card, 2�
 
 Replace Frost Warden and its reference with the actual assigned character. Do not claim a rig or animation works from a still render.
 
+## Worked prompt: one generated Steal a Character thumbnail
+
+> Create one **AI-generated 16:9 Crystal Escape thumbnail**, optionally guided by a Blender render for exact geometry and grip. Use the actual `ThumbnailPlayerRig`, Frost Warden, Ibex and Crystal zone reference images from [place/source links]. The Studio screenshots establish identity and game facts; do not deliver a raw Studio screenshot as the finished artwork.
+>
+> Depict the runner moving right with room ahead, holding Frost Warden with both hands at believable contact points. Put Ibex on the left and keep all three silhouettes separate at 320 × 180. Use a low three-quarter camera, bright clean toy-like Roblox materials, readable studs, one coherent shadow direction and controlled accents. Keep the exact face, clothing, proportions and signature parts from the references; do not invent limbs, weapons, accessories or gameplay abilities.
+>
+> Generate [3–4] compositions, inspect full-size anatomy and small proofs, and reject distorted hands, hovering carried weight, merged faces, waxy materials or overprocessed glow. If grip repeatedly fails, pose the character and carry in Blender and use the render, mask or depth to guide the next AI edit. Return the selected final, prompt and source references, small proof, rejected variants with reasons and an honest list of unverified game details. Label it proposed until reviewed.
+
+For icons, write a separate square composition rather than cropping the wide shot. Never call the Studio captures the final deliverable. Follow [[Thumbnail storyboard and render workflow]] and [[Discovery art defect checklist]].
+
 ## Corrective prompt after a failed proof
 
 > The current [raw capture or file] fails [one observable criterion]. At [camera/scale], [specific part] is [measured or clearly described difference]. The approved reference shows [relevant shape or relationship]. Keep [working features and files]. Repair [blockout / rig / material / composition] in the editable source, then recapture [same view] and [one adjacent view]. Show old and new captures side by side and state whether the criterion now passes. Do not add decoration or begin another asset until this check passes.
