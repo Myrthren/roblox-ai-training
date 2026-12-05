@@ -2,6 +2,10 @@
 
 Production playbook for original Plunium games in the style of Roblox's viral collect-and-steal simulators. The case studies use **Steal An Egg** by and Collect Rare Pets (place 107778070777162) and **Break and Steal an Egg** by ILGames x Eggs (place 114326934417838). Historical footage and screenshots describe specific builds. Original Plunium recipes and prototype numbers are marked as design proposals. [Steal An Egg on Roblox](https://www.roblox.com/games/107778070777162/Steal-An-Egg) · [Break and Steal an Egg on Roblox](https://www.roblox.com/games/114326934417838/Break-and-Steal-an-Egg)
 
+## Writing a build prompt
+
+Start with [[Prompt contract and correction prompts]] to turn the user's reference images, exact project target, rejected defects and proof requirements into a bounded task. Use its model example for Blender work and its corrective prompt after a failed proof. Then open the relevant task notes below.
+
 ## Building a whole playable slice with Claude?
 
 Start with the [one-shot build brief](Gameplay%20Systems%20and%20Testing/10%20-%20One-shot%20build%20brief.md). Use the [blind benchmark and scorecard](Gameplay%20Systems%20and%20Testing/11%20-%20Blind%20benchmark%20and%20scorecard.md) to score the result from Studio evidence. For a single asset, choose its folder below.
