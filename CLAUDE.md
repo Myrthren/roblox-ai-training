@@ -4,5 +4,5 @@ This vault is a production reference for original Roblox collect-and-steal games
 
 - Work in the designated Roblox project or scratch place, not in this vault. Do not publish or edit a live place by default.
 - Confirm project, branch and build/test access before work. Use the existing hierarchy and gameplay contracts when adapting a project; use the brief's defaults only for a new slice.
-- Do not substitute stock/generated art for required in-game rigs or call a scripted, unrun result playable. Distinguish a captured playtest from a plan or render.
+- Build required in-game rigs as real game assets. For promotional icons and thumbnails, use AI-generated final art or AI generation guided by Blender, following the current user direction in the thumbnail style gate. A generated image is not evidence that a game mechanic works. Distinguish a captured playtest from a plan or render.
 - Finish one coherent zone with a real first reward and upgrade before scaling content. Correct the defects yourself and rerun the affected checks within the session.
