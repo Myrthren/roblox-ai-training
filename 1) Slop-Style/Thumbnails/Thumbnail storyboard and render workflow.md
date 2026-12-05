@@ -15,18 +15,18 @@ Use 16:9. Work at 1920 × 1080 and export a 320 × 180 proof. For an art-directe
 
 Submit the thumbnail with a single sentence describing the action and a matching screenshot of the actual feature. Review the face, hands, feet, shadow and carried rig at full size. At feed size, remove any words whose only effect is to fill empty sky. If testing two assets, change one major idea at a time and compare performance on the same surface and time window. Track clicks and evidence that the depicted action matches what players find after joining.
 
-## Plunium style gate: handmade-looking Roblox discovery art
+## Plunium style gate: generated Roblox discovery art
 
-**Feedback from the Steal a Character review:** the recovered batch is not the quality reference. Using real Studio models was necessary, but it wasn't sufficient. In *Crown Getaway*, the carried Golden Noob and the Gryphon crowd the same part of the frame, which makes a chase read like a pile of models. Treat that as a rejected composition, not a rejected stock rig.
+**Current direction from the user:** produce the final icon or thumbnail through AI image generation, or AI generation mixed with Blender modelling/rendering. The earlier Studio-only *Crown Getaway*, *Crystal Close Call* and *Magma Breakaway* shots are rejected as final style examples. Do not ask the user to pick a favourite from that batch. Raw Studio captures may supply character identity, mechanics and environment facts, and Blender may supply controlled geometry and posing.
 
-**What to take from the references:** the snow scene separates the large guard from the runner and clearly shows a prize being held. The vault scene uses visible studs, clean toy-like materials, simple shadows and selectively bright colour. Borrow the visual logic, not the competitor's assets, text, exact staging or colour scheme. One glance should answer: **Who stole what, and which way are they going?**
+The intended finish should look deliberately art-directed and game-like rather than visibly synthetic: clean blocky anatomy, recognisable actual character design, a convincing supported carry, crisp edges, consistent perspective and simple coherent shadows. Use studs and toy-like material cues where useful. Reject melted accessories, inflated hands, extra joints, waxy/plastic faces, arbitrary bloom and floating feet. No amount of post-processing fixes a malformed pose.
 
-### First remake: Crystal escape, one 16:9 proof
+### First generated brief: Crystal escape
 
-- Stage the actual `ThumbnailPlayerRig`, Frost Warden and the Ibex in a scratch scene. Keep the original faces, limbs, clothing and accessories. Use the in-game carry animation or hand-pose the same rigs.
-- Put the Ibex on the left, runner on the right, and leave space ahead of the runner. Angle Frost Warden so the silhouette reads as a separate character and both hands visibly support it. If the two silhouettes merge, change blocking and camera first.
-- Use bright daylight, a low three-quarter camera and actual studded floor geometry/material. Start without lettering, glow or motion effects. Add only accents that improve the read. Do not repaint, replace or extend the render with generated pixels.
-- Review the untouched Studio render and a 320 × 180 crop side by side. Face, guard and prize must read separately without text. Check hands and feet at full size. Show a side pose if the grip is unclear. If any test fails, re-pose or reframe and recapture in the same session.
-- Get feedback on this single widescreen proof before making a square crop or more variants. Until then, label the shot **proposed**, not approved.
+- Read the actual `ThumbnailPlayerRig`, Frost Warden and Ibex references from the target place. Record the face, outfit, head and limb ratios, identifying armour and the zone's structural shapes. Use gameplay captures as references, not as the finished thumbnail.
+- Write a composition prompt: Ibex enters from left, runner moves right with open escape space, Frost Warden is visibly supported by both hands, and the three silhouettes do not merge. Specify a low three-quarter view, clean daytime light, toy-like Roblox geometry and a coherent ground plane.
+- Generate several controlled variants with the same action. If grip or anatomy repeatedly fails, pose the real or a faithful Blender model and use its render, mask or depth as guidance for AI editing. Preserve recognizable source identity in the final result.
+- Review full-size face, hands, feet and carried character, plus the 320 × 180 proof. Reject any distorted or generic substitute. Correct the failing composition or model guide and regenerate. Keep the prompt, selected image, rejected examples and the reason for selection.
+- Get feedback on this single widescreen proof before making a square composition or more variants. Until then, label the shot **proposed**, not approved.
 
-**Studio access check:** verify the exact place, source rigs and a raw viewport capture before claiming a remake. If access is missing, leave the deliverable blocked rather than using a generated substitute.
+**Evidence check:** verify the exact place and reference assets before asserting that the generated shot depicts in-game characters. If Studio access is missing, use provided reference sheets and label what could not be verified. Do not claim that a generated image is a raw Studio frame or that an untested mechanic works.

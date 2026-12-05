@@ -74,14 +74,14 @@ Retrieve the relevant references and inspect the existing workspace. If a screen
 
 **Input:** finished hero/game assets and exact intended player action.
 
-**Output:** source scene or layered artwork, square icon, wide thumbnail, 96 px and feed-width previews, two rounds of annotated comparison.
+**Output:** generation prompt and source references, optional Blender scene/renders, selected AI-generated square icon and wide thumbnail, 96 px and feed-width previews, two rounds of annotated comparison.
 
 1. Write a single sentence describing the action shown, for example “a player breaks a relic egg while a mechanical guardian wakes.” If the image shows multiple unrelated moments, simplify.
 2. Storyboard six thumbnails as black shapes. Give each a visible player, reward and risk. Choose two distinct camera angles. Compare with both studied games' media in [[05 - Visual benchmark and asset recipes]].
-3. Render original game assets in final materials. Control pose, eye line and tool direction. Bring reward into foreground and make threat legible in rear plane.
+3. Generate final art from actual game asset references, optionally using posed Blender renders to guide anatomy and contact. Control pose, eye line and tool direction. Bring reward into foreground and make threat legible in rear plane. Raw Studio screenshots are references, not final promotional art.
 4. Add environment motif only where it strengthens the story. Aim for a distinct game identity, not a recreation of an observed thumbnail.
 5. Inspect icon at small size, wide thumbnail at card width and phone crop. Reject unreadable typography, cropped limbs/egg, merged silhouette and excess glow.
-6. Export source and finals. Record the visual comparison and exact final filenames.
+6. Save prompts, selected and rejected iterations, optional Blender sources and finals. Record the visual comparison and exact final filenames.
 
 ## How Claude should report progress
 

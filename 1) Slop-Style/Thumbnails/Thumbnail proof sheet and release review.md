@@ -15,7 +15,7 @@ python make_discovery_proof.py --icon icon.png --thumbnail chase.png --out disco
 | Centre inset | Cropping 7% from every edge keeps face and grip safe. Stress the subject positions before changing actual framing. |
 | Bottom overlay | A band over the lower 15% does not hide the only clue. Stress test, then inspect the real page placement. |
 
-The utility was exercised on reference-sized files. These proofs measure readability. Use [[Discovery art defect checklist]] for geometry and shadow review. Compare color and value when text is off. Keep an editable source file with artwork, props and alternate overlays.
+The utility was exercised on reference-sized files. These proofs measure readability for AI-generated art, Blender-assisted generation and renders alike. Use [[Discovery art defect checklist]] for anatomy, identity, geometry and shadow review. Compare color and value when text is off. Keep an editable source file with artwork, props and alternate overlays.
 
 ## Prepare the actual upload
 
@@ -25,4 +25,4 @@ The utility was exercised on reference-sized files. These proofs measure readabi
 
 ## Claude handoff example
 
-Build one square shot showing the Nuclear carrier and a separate wide shot showing the reachable escape route. Use the approved rig and model assets. Produce a reference screenshot, flat proof, neutral render, final, 100% and small contact sheets, and an annotated list of actual fixes. A reviewer must be able to trace all characters and terrain to source and verify hand contact. Keep any factual value claim paired with an in-game capture. Use [[Square icon shot cards for Plunium]] and [[Render game assets for discovery art]].
+Build one AI-generated square shot showing the Nuclear carrier and a separate AI-generated wide shot showing the reachable escape route. Use actual character/zone references to hold identity; a Blender pose/render may guide generation when hands or proportions fail. Produce reference captures, generation prompt and selected iterations, final, 100% and small contact sheets, and an annotated list of actual fixes. A reviewer must be able to trace the character design to the game and verify hand contact. Keep any factual value claim paired with an in-game capture. Use [[Square icon shot cards for Plunium]] and [[Render game assets for discovery art]].
