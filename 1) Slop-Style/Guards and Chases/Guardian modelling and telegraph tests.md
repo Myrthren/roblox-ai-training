@@ -11,3 +11,5 @@ Use three primary volumes for an original inspection walker: torso with a broad 
 For a quadruped alternative, use shoulder and pelvis supports, leave a gap beneath the belly and choose one silhouette detail beyond the head. Check front and rear footprints. Test jaw and fins for intersections in a sprint pose. Keep a deliberately chosen collision proxy and test agreement with visible contact at different angles. Distinguish idle, alert, pursuit and reset in each clip. [Recorded Break pickup-to-chase sequence](https://playsurge.gg/breakdowns/break-and-steal-an-egg)
 
 For review record eye-height footage with guard moving left, right and straight toward camera. Validate visibility from nearest and deepest pickup positions. Add the route and timing tests from [[Guard pursuit tuning and playtest]]. The guard should remain recognizable as a flat silhouette, its alert should read from behind, and its attack bounds should match what a player can infer from its motion.
+
+Target look and attack timing from the owner's videos: [[Studded creature style bible]].

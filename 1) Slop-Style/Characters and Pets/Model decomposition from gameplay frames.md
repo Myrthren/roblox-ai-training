@@ -19,3 +19,5 @@ The bird has four high-level shapes: pale head, orange beak, blue body and red r
 | Mutation treatment | One layer of new accent, surface response or original local VFX | Body, face and animation still read with bloom active. |
 
 For a newly designed humanoid character, block out helmet, torso and major apparel first. Put the hero detail on a major silhouette edge and retain a quieter opposite side. Model the head from front and side in identical scale. Place irises and eyelids on the same face plane where appropriate, then check a ¾ render. For a carried pose, test the arc of arms, legs and accessories in motion. If hands float, fix constraints and attachment points first. See [[Blender to Studio asset pipeline]].
+
+Newer and closer to the target look: [[Studded creature style bible]].

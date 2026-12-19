@@ -6,6 +6,10 @@ Production playbook for original Plunium games in the style of Roblox's viral co
 
 Start with the [one-shot build brief](Gameplay%20Systems%20and%20Testing/10%20-%20One-shot%20build%20brief.md). Use the [blind benchmark and scorecard](Gameplay%20Systems%20and%20Testing/11%20-%20Blind%20benchmark%20and%20scorecard.md) to score the result from Studio evidence. For a single asset, choose its folder below.
 
+## Modelling a creature, guard or prop?
+
+Start with the [[Studded creature style bible]]: the owner's own video references, with colours, stud size, proportions and a score sheet. Build it with the [[Studded creature build pipeline]], which includes the tested way to get paint and studs on the same mesh.
+
 ## Promotional art
 
 For promotional art, start with [[Measured icon art direction from three games]] and [[Measured wide thumbnail composition and hierarchy]]. Follow [[Render game assets for discovery art]], [[Discovery art defect checklist]] and [[Thumbnail proof sheet and release review]] to produce and verify an original render. For the current handmade look and next Studio shot, use the Plunium style gate in [[Thumbnail storyboard and render workflow]].

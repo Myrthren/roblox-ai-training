@@ -11,3 +11,5 @@ The near bird has a generous white head, orange projecting beak, broad navy body
 ## Translate to Steal a Character
 
 An original premium character needs the equivalent of those clean creature silhouettes. For an armoured humanoid, select one structural trait such as broad asymmetrical pauldrons, a tall segmented helmet, or a coat split into large panels. Keep a distinct head and hands, and let shape establish identity before surface patterns. A player spotting it over a pen fence should recognize it from the side or rear. Compare one beginner character, one mid-tier piece and one hero by eye in an actual pen. A tier upgrade can add construction detail while preserving a readable overall mass.
+
+Owner-supplied video references: [[Studded creature style bible]].

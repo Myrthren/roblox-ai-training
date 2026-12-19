@@ -10,3 +10,5 @@ This is a production method for original assets based on visible construction, n
 6. **Measure in context.** Render an isolated ¾ and default gameplay camera. Fill all expected plots with representative size/variant mixes. Compare frame time, memory and scene complexity before/after under the same conditions. Verify the export preserves materials and animation with a live Studio run.
 
 Record source mesh triangle counts by role, applied export transforms, instance count, texture dimensions, revision, exported formats, anchors and pose evidence. Avoid generic budgets copied from another game. Share the scene budget and device test results with whoever accepts the model. [[Original Nuclear kit prototype]] is a runnable example of fixed dimensions, original silhouettes and a two-camera review on a simplified hard-surface kit.
+
+For studded creatures, follow [[Studded creature build pipeline]]. A texture on the mesh hides the stud material.
