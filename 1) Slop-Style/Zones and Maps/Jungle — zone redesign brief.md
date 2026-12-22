@@ -1,5 +1,7 @@
 # Jungle — zone redesign brief
 
+> **Done:** this zone was rebuilt in December 2026. See it in [[Plunium building style]]. The text below is the original brief, so its remarks about the "current version" describe the old zone.
+
 **Feeling:** lush, ancient and adventurous; humid green canopy over a clear, worn route to a guarded ruin.
 
 ## Look references

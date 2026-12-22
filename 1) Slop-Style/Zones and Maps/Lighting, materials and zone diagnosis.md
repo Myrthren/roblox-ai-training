@@ -1,5 +1,7 @@
 # Lighting, materials and zone diagnosis
 
+> **Live values:** the lighting and stud settings that work with our painted models are in [[Plunium building style]]. The Nuclear palette below is an early proposal.
+
 ## Reconstruct the effect visible on screen
 
 The Hell screenshot has cool dark ground, dark angular silhouettes and warm transparent-looking seams along rock fins. The Galaxy frame uses a darker environment and small highly bright regions of shell or halo. A very bright core with a still-visible background edge is a better target than globally increasing Bloom. Candy puts the brightest hues into large surfaces, then gets useful contrast from a green guard against pink. These are observations of output. The lighting engine and source materials are unknown. [Dated zone frames](https://breakstealegg.wiki/zones/)

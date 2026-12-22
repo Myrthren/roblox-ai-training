@@ -1,5 +1,7 @@
 # Modular zone kit and Studio assembly
 
+> **Look:** use [[Plunium building style]] for shapes, colours, studs and lighting. This page covers the grid, pivots and build order.
+
 ## Establish the module grid
 
 Measure the real avatar height **H** and width **W** in the target build. Measure walkable width from collision boundaries and length from the entry plane to the last usable target. Start an original corridor study with a main route 5–7 W wide. Keep the nearest target just off its centre. Allow room to move around another player at the entrance. Size a starter target about 0.45–0.75 H and place target and guard in different screen regions as you approach. Increase the guard and landmark in stages while checking projected size. The values are Plunium blockout ranges. Compare against measured frames in [[Zone frame measurements and composition]].
@@ -17,7 +19,7 @@ Measure the real avatar height **H** and width **W** in the target build. Measur
 1. Make a reusable kit model and a disposable graybox. Align pivots, lane and collisions first. Walk at early and late Speed. Check edge rails and corner transitions with the live controller.
 2. Add entrance, safety boundary, target sockets, guard anchors and return line. Validate visibility with the gameplay camera locked to three repeatable positions.
 3. Add landmark and 2–3 medium-scale prop clusters. Give the nearest and farthest target distinct background values. Inspect screenshot in grayscale, then choose palette.
-4. Apply materials by role: ground, structure, target, threat and accent. Introduce decal or mesh studs where they establish scale. Use texture or material repetition in large areas. Profile before using individual instances per stud.
+4. Apply materials by role: ground, structure, target, threat and accent. Use the stud `MaterialVariant` for studs. Do not model them or use a decal. Use texture or material repetition in large areas. Profile before using individual instances per stud.
 5. Add the sound and VFX pass after the route and focal points work. Test concurrent effects, then check whether any gameplay cue depends on graphics quality. Profile many active guards and full plots together. [Roblox performance guidance](https://create.roblox.com/docs/performance-optimization/design)
 
 During a redesign, keep the active scene available as a comparison and exercise interactions through the normal game entry. Record before and after screenshots at identical transforms. Capture approach, guard view, deepest target and safe return. Flag geometry that only looks good in freecam. See [[Original Nuclear kit prototype]] for a runnable blockout.

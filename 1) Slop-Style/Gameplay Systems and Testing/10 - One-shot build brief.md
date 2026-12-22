@@ -4,7 +4,7 @@ Use this when asked to make an original *Steal An Egg*-style game. The one-sessi
 
 ## 1. Start with the right inputs
 
-Use a scratch place or designated development checkout. Read the existing hierarchy, asset library and gameplay contracts. Prefer existing rigs, UI, conventions and save behavior over the defaults below. If starting fresh, choose original names and use a simple native geometry kit. If Studio cannot be reached, finish what you can in the project, mark Studio evidence as blocked, and say exactly how to reproduce the pending tests. Never make up screenshots, timings or passes. Do not publish.
+Use a scratch place or designated development checkout. Read the existing hierarchy, asset library and gameplay contracts. Prefer existing rigs, UI, conventions and save behavior over the defaults below. If starting fresh, choose original names and greybox with simple parts. Finished art follows [Plunium building style](../Zones%20and%20Maps/Plunium%20building%20style.md) and screens follow [Plunium screen UI style](../UI%20and%20UX/Plunium%20screen%20UI%20style.md). If Studio cannot be reached, finish what you can in the project, mark Studio evidence as blocked, and say exactly how to reproduce the pending tests. Never make up screenshots, timings or passes. Do not publish.
 
 ## 2. Starter slice: Relay Yard
 
@@ -35,7 +35,7 @@ Sketch the route from the player's view: spawn/safe pen → clear opening → re
 | --- | --- | --- |
 | A. Greybox | Put entry, prize, guard, split path and banking point in the real place. Walk the route with the intended camera. | A tester can point to the prize and what looks like safety, without a map. |
 | B. Wire the loop | Make availability, carrier, reward IDs, deposit, earnings and purchases authoritative on the server. Clients present state. Add guard catch, expiry, drop/death/disconnect cleanup and clear outcomes for full pen. | A complete run changes real world/HUD state. Two clients contest one reward; the losing client gets clear feedback and nobody can bank twice. |
-| C. Finish the first view | Replace gray geometry with an original limited palette and landmark. Add anticipation, supported grab/carry, chase cues, bank reveal and visible upgrade payoff. | Colour and grayscale camera captures read at actual play distance; phone taps work without covering the action. |
+| C. Finish the first view | Replace gray geometry in the [Plunium building style](../Zones%20and%20Maps/Plunium%20building%20style.md), with one landmark. Show the owner one hero object and one prop before building the rest. Add anticipation, supported grab/carry, chase cues, bank reveal and visible upgrade payoff. | Colour and grayscale camera captures read at actual play distance; phone taps work without covering the action. |
 | D. Verify and correct | Run a successful and failed run from fresh spawn, the narrow-phone test, and a two-client test. Re-run checks after correcting the worst issue; record one before/after. Export the icon last. | The [scorecard](11%20-%20Blind%20benchmark%20and%20scorecard.md) is filled from evidence, not intention. |
 
 Do not add another zone, monetisation, trading, seasonal menus or a large roster to hide failures in this loop. For a scratch build, a reset on reconnect is acceptable if disclosed and it doesn't leave ghost ownership or duplicated rewards. For an existing game, exercise its actual save behaviour and preserve it.

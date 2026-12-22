@@ -1,5 +1,7 @@
 # Egg geometry, readable tiers and break parts
 
+> **Look:** use [[Plunium building style]] for shapes, colours, studs and lighting. This page covers egg structure and break parts.
+
 The **Galaxy** image shows dark stepped shells with a pale central star and separate warm fireball silhouettes. The luminous area does most of the rarity signalling. The **Hell** frame shows bright orange low shell bases below pale wings, and a darker angular shell with orange seam lines. These different eggs can share a stage footprint while remaining individually legible. [Galaxy image](https://breakstealegg.wiki/images/gameplay/zone-9.webp) · [Hell image](https://breakstealegg.wiki/images/gameplay/zone-7.webp)
 
 ## Model an original family

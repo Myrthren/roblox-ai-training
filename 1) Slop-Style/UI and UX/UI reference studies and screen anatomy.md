@@ -1,5 +1,7 @@
 # UI reference studies and screen anatomy
 
+> These are studies of other games, for layout ideas. Build Plunium screens in the [[Plunium screen UI style]].
+
 ![Break early gameplay HUD](https://r2.bloxron.com/break-and-steal-an-egg/images/Break-and-Steal-an-Egg-beginner.webp?v=20261004-1)
 
 The central tutorial text rides at the top and its large downward arrow leads to the target directly above the avatar. The red boundary spans the bottom. Side navigation uses rectangular labels on the left and small square icons on the right. The lower centre has one visually dominant Auto Swing button. Speed and Cash use tiny pictures and contrasting foreground colours. The centre stays usable for movement even as the interface pushes the player toward the egg. [Beginner guide](https://bloxron.com/break-and-steal-an-egg/beginner-guide)

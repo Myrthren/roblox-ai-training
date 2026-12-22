@@ -1,5 +1,7 @@
 # UI transitions and interaction specifications
 
+> **Look:** use [[Plunium screen UI style]] for colours, fonts, outlines and window design. This page covers timing and server confirmation.
+
 A dated Break account describes pickaxe input, egg health, hatch preview, claim, then visible guard pursuit. The Steal account describes carrying an egg across safety and growing it back at the base. Both rely on a visible state change after the server outcome. [Break gameplay sequence](https://playsurge.gg/breakdowns/break-and-steal-an-egg) · [Steal gameplay sequence](https://playsurge.gg/breakdowns/steal-an-egg)
 
 | Transition | Client may show immediately | Client waits for authority before |

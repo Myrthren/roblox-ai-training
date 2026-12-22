@@ -1,5 +1,7 @@
 # Measured HUD and menu anatomy
 
+> These are studies of other games, for layout ideas. Build Plunium screens in the [[Plunium screen UI style]].
+
 Coordinates are approximate and use a top-left origin. The menu and tool references are already cropped, so their measurements describe the captured panel. Use them to understand the visual hierarchy.
 
 ![Break opening HUD](https://r2.bloxron.com/break-and-steal-an-egg/images/Break-and-Steal-an-Egg-beginner.webp?v=20261004-1)

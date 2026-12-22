@@ -1,6 +1,6 @@
 # Roblox UI components and responsive layout
 
-Refer to [[Measured HUD and menu anatomy]] for the information hierarchy. Use an original industrial panel vocabulary for Steal a Character: navy panels, neutral outlines, cream text, amber pointers and one green status colour. Use the current game's icon style. Build the kit from production components, then assemble screens from those components.
+Refer to [[Measured HUD and menu anatomy]] for the information hierarchy. For the look, use [[Plunium screen UI style]]: sharp flat panels, gradient headers, a neutral grey body and heavy white Montserrat with black outlines. (An older version of this note proposed navy panels with cream text. That was never used.) Build the kit from production components, then assemble screens from those components.
 
 | Component | Roblox implementation | Starting point and behaviour |
 | --- | --- | --- |
@@ -28,6 +28,6 @@ ScreenGui
 
 Use scale for anchors and widths that adapt to viewport. Use offsets for padding and touch minimums. Use AnchorPoint to keep edges stable. Constrain panel size and use a ScrollingFrame for overflow. Separate application state from navigation and state transitions. The safe area should respect device insets and reserved controls. Use Keyboard and Gamepad mappings, avoid relying on hover. [Roblox UI position and size](https://create.roblox.com/docs/ui/position-and-size) · [UI layout structures](https://create.roblox.com/docs/ui/list-flex-layouts)
 
-Start with at least a 44-pixel touch region in the design mock, then verify actual target size on devices. For desktop the Index can use a landscape side/detail layout. For narrow layouts use a single collection column with the selected card below or a separate detail sheet. On phones, the side growth drawer can close into a tab during pursuit. Use UIStroke sparingly and review outlines and text at the final rendered scale. If the run panel can cover the carried item, anchor it to a safe edge and hide the lowest priority notifications.
+Start with at least a 44-pixel touch region in the design mock, then verify actual target size on devices. For desktop the Index can use a landscape side/detail layout. For narrow layouts use a single collection column with the selected card below or a separate detail sheet. On phones, the side growth drawer can close into a tab during pursuit. Use the outline widths in the style page and review outlines and text at the final rendered scale. Keep each HUD item in the same corner on every device and scale it down; move it only for a real overlap. If the run panel can cover the carried item, anchor it to a safe edge and hide the lowest priority notifications.
 
 Test zoom, input mode switch and 1-, 4- and high-value abbreviated counters. Use Studio's device modes to verify that a modal can be closed after entering with keyboard, touch or gamepad. [Studio testing modes](https://create.roblox.com/docs/studio/testing-modes)

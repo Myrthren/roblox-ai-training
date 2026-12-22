@@ -1,5 +1,7 @@
 # Machine and tool construction from references
 
+> **Look:** use [[Plunium building style]] for shapes, colours, studs and lighting. This page covers how each machine is put together.
+
 ![Steal training machine](https://eggipedia.com/images/sae/shots/tapis.webp)
 
 The belt forms the darkest uninterrupted rectangle. Two yellow strips outline its travel direction. Lamps sit on chunky front corners, and an upright console and crest form a rear silhouette distinct from the running zone. The dark belt keeps the foot contact readable among blue effects. [Source guide](https://eggipedia.com/)

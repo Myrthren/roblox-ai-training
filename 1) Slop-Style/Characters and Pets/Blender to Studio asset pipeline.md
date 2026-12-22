@@ -1,5 +1,7 @@
 # Blender to Studio asset pipeline
 
+> For Plunium models, paint with vertex colours and use the stud material. A texture hides the studs. See [[Plunium building style]].
+
 This is a production method for original assets based on visible construction, not a claim about the reference meshes. Compare [[Model decomposition from gameplay frames]].
 
 1. **Blockout.** Add a calibrated avatar proxy and set a reference floor plane. Isolate torso, head, limbs and key appendages. Use front, side, rear and ¾ blockout views at matching distance. Inspect at 96 px and in a full-scene view. Use Mirror on symmetric pieces and add the characteristic asymmetry after approving the core form.

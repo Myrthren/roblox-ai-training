@@ -1,5 +1,7 @@
 # Original Nuclear kit prototype
 
+> This is an early greybox. For the approved shapes and colours, use [[Plunium building style]].
+
 This original blockout translates observed staging from the Break zone frames into a Steal a Character setting. It uses dark neutral surfaces, a clear route, offset prize bays and a compact guard silhouette. Cooling towers identify the destination. All dimensions are prototype units. The screenshot analysis is in [[Zone frame measurements and composition]].
 
 ![Approach and skyline](Nuclear%20blockout.jpg)

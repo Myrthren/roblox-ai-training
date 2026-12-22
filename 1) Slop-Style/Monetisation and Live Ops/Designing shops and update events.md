@@ -1,5 +1,7 @@
 # Designing shops and update events
 
+> Build shop windows and cards in the [[Plunium screen UI style]].
+
 ## Shop spec
 
 For every item record artwork, acquisition path, visible effect, price source, eligibility, ownership type, delivery and retry behaviour. Show a cash route clearly whenever it exists and only show a paid skip after a player understands what will be skipped. Gate premium purchases and paid random items per Roblox guidance. For paid random items check required odds disclosure and restrictions before implementing the feature. [Roblox paid random items guidance](https://create.roblox.com/docs/production/monetization/paid-random-items)

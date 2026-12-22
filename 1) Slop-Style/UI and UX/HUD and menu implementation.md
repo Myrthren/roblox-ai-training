@@ -1,5 +1,7 @@
 # HUD and menu implementation
 
+> **Look:** use [[Plunium screen UI style]] for colours, fonts, outlines and window design. This page covers states and behaviour.
+
 For annotated panel bounds, Roblox component details and server-confirmed transitions, see [[Measured HUD and menu anatomy]], [[Roblox UI components and responsive layout]] and [[UI transitions and interaction specifications]].
 
 ## Screen state contract
@@ -21,4 +23,4 @@ Preview a narrow mobile layout at 390 × 844 CSS-equivalent pixels in the design
 
 Shop card order is item picture, title, one stat change, then action. Display equipped, affordable, unavailable and insufficient-cash states. Index card order is identification, collection progress, reward and claim. Store claim state per entry across refreshes. The client should avoid showing a successful purchase or claim before confirmation.
 
-For Steal a Character, use clear white icon silhouettes with consistent dark edge widths when that matches the existing HUD. Differentiate cash from Speed through the glyph shape first and hue second. Keep counters reachable visually while avoiding the joystick and jump regions. Verify pointer, gamepad focus and touch in Studio before reviewing decorative colour. [Roblox UI documentation](https://create.roblox.com/docs/ui)
+Use full-colour sticker icons with a consistent black edge, as in [[Plunium screen UI style]]. Differentiate cash from Speed through the glyph shape first and hue second. Keep counters reachable visually while avoiding the joystick and jump regions. Verify pointer, gamepad focus and touch in Studio before reviewing decorative colour. [Roblox UI documentation](https://create.roblox.com/docs/ui)

@@ -1,5 +1,7 @@
 # Walking pens and upgrade tiers
 
+> **Look:** use [[Plunium building style]] for shapes, colours, studs and lighting. This page covers pen layout and upgrade steps.
+
 Start from [[Pen and base reference studies]]. Use a reusable floor frame, gate and path sockets. Rebuild decorative layers around the same dependable attachment contract. For Steal a Character's walking pens, mark a safe walk lane, separate display bays, an owner entry, a visitor viewpoint and a collection or management action. Check child paths stay inside the pen if a large character turns.
 
 For a prototype, block a 12 × 9 avatar-width rectangle, a central aisle about 2 avatar widths, and four display positions on each side. Leave nodes clear around corners. Test the maximum hitbox before locking spacing. Select one screenshot camera outside the plot and one at entry. With the pen full, confirm at least the nearest four figures present distinctive silhouettes and labels avoid faces.

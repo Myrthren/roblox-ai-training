@@ -1,5 +1,7 @@
 # World construction and interface — build from the player's view
 
+> **Look:** use [[Plunium building style]] for shapes, colours, studs and lighting. This page covers layout and game states. For screens, use [[Plunium screen UI style]].
+
 Read [[05 - Visual benchmark and asset recipes]] for eggs, pets and promotional art. This note explains how to assemble the game around those assets and how to check the result at normal play scale.
 
 ## 1. World layout extracted from the references

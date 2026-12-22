@@ -1,5 +1,7 @@
 # Player-view zone evidence and Steal a Character quality brief
 
+> The Steal a Character zones have since been rebuilt. For the result and its rules, see [[Plunium building style]].
+
 Reviewed 3 December 2026 from four user-supplied Roblox screenshots and three short user-supplied clips. The source games and exact in-game measurements have not been verified. The screenshots and clips were supplied in the conversation and are stored in the `Player-view references/` folder. The observations below describe visible features; the recommendations are original design decisions for Plunium.
 
 ## Four screenshot studies

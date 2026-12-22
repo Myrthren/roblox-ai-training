@@ -2,6 +2,16 @@
 
 Production playbook for original Plunium games in the style of Roblox's viral collect-and-steal simulators. The case studies use **Steal An Egg** by and Collect Rare Pets (place 107778070777162) and **Break and Steal an Egg** by ILGames x Eggs (place 114326934417838). Historical footage and screenshots describe specific builds. Original Plunium recipes and prototype numbers are marked as design proposals. [Steal An Egg on Roblox](https://www.roblox.com/games/107778070777162/Steal-An-Egg) · [Break and Steal an Egg on Roblox](https://www.roblox.com/games/114326934417838/Break-and-Steal-an-Egg)
 
+## Plunium house style (read this first)
+
+Every Plunium game uses the look approved in Steal A Character!:
+
+- **Screens, menus, buttons and HUD:** [[Plunium screen UI style]]
+- **Maps, props, eggs and machines:** [[Plunium building style]]
+- **Guards, pets and bosses:** [[Studded creature style bible]]
+
+Where another note describes a different look, these three win. The studies of other games are for layout, behaviour and ideas.
+
 ## Building a whole playable slice with Claude?
 
 Start with the [one-shot build brief](Gameplay%20Systems%20and%20Testing/10%20-%20One-shot%20build%20brief.md). Use the [blind benchmark and scorecard](Gameplay%20Systems%20and%20Testing/11%20-%20Blind%20benchmark%20and%20scorecard.md) to score the result from Studio evidence. For a single asset, choose its folder below.
@@ -18,8 +28,8 @@ For promotional art, start with [[Measured icon art direction from three games]]
 
 | Task                  | Reference analysis                                    | Build and verify                                                                                                         |
 | --------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Zone blockout         | [[Zone frame measurements and composition]]           | [[Modular zone kit and Studio assembly]], [[Lighting, materials and zone diagnosis]], [[Original Nuclear kit prototype]] |
-| HUD and menus         | [[Measured HUD and menu anatomy]]                     | [[Roblox UI components and responsive layout]], [[UI transitions and interaction specifications]]                        |
+| Zone blockout         | [[Plunium building style]], [[Zone frame measurements and composition]] | [[Modular zone kit and Studio assembly]], [[Lighting, materials and zone diagnosis]], [[Original Nuclear kit prototype]] |
+| HUD and menus         | [[Plunium screen UI style]], [[Measured HUD and menu anatomy]] | [[Roblox UI components and responsive layout]], [[UI transitions and interaction specifications]]                        |
 | Character or pet      | [[Model decomposition from gameplay frames]]          | [[Blender to Studio asset pipeline]]                                                                                     |
 | Eggs and guards       | [[Egg geometry, readable tiers and break parts]]      | [[Guardian modelling and telegraph tests]]                                                                               |
 | Pens and machines     | [[Plot construction, walking rigs and label density]] | [[Machine and tool construction from references]]                                                                        |
@@ -46,7 +56,7 @@ For promotional art, start with [[Measured icon art direction from three games]]
 
 ## Steal a Character zone redesigns
 
-Open the individual visual briefs before reworking the existing corridor: [[Volcano — zone redesign brief]], [[Candy — zone redesign brief]], [[Jungle — zone redesign brief]], [[Cyber — zone redesign brief]] and [[Heaven — zone redesign brief]]. Each has three image references, a one-line feeling, the current-version failure to check in Studio, and specific landmark, path and prop requirements. The notes do not claim a live Studio inspection; capture the existing zone before making a final removal list.
+**Done:** all of these zones were rebuilt in December 2026 in the [[Plunium building style]]. The briefs are kept as history and as examples of how to write one: [[Volcano — zone redesign brief]], [[Candy — zone redesign brief]], [[Jungle — zone redesign brief]], [[Cyber — zone redesign brief]] and [[Heaven — zone redesign brief]]. Each has three image references, a one-line feeling, the current-version failure to check in Studio, and specific landmark, path and prop requirements. The notes do not claim a live Studio inspection; capture the existing zone before making a final removal list.
 
 ## Use the notes during production
 

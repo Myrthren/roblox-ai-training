@@ -1,5 +1,7 @@
 # Candy — zone redesign brief
 
+> **Done:** this zone was rebuilt in December 2026. See it in [[Plunium building style]]. The text below is the original brief, so its remarks about the "current version" describe the old zone.
+
 **Feeling:** playful and tempting, with a slightly dangerous sugar-factory scale; saturated candy landmarks but a calm, readable route.
 
 ## Look references

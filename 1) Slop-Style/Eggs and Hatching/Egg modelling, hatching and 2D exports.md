@@ -1,5 +1,7 @@
 # Egg modelling, hatching and 2D exports
 
+> **Look:** use [[Plunium building style]] for shapes, colours, studs and lighting. This page covers modelling steps and exports.
+
 Start with [[Egg reference studies]]. For a new industrial egg test three distinct silhouettes before shading: upright ceramic pod with a side flange, squat ribbed alloy capsule, and thick molten shell cradled by three canted prongs. Keep one visible open area around the centre of the shell so a crack, badge or select outline has somewhere to read.
 
 1. Use an avatar-scale blockout and check camera distance. A sample shell can start at 0.55 avatar heights tall, with its broadest width at roughly a third up the shell. Keep socket and root separate. Attach the carry grip below the centre of mass and use a separate orientation for display. Test the largest variant in a pen.
